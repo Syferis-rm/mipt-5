@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Užrašai</string>
+
+    <!-- Storage -->
+    <string name="storage_label">Saugojimo vieta</string>
+    <string name="storage_sqlite">SQLite</string>
+    <string name="storage_file">JSON failas</string>
+
+    <!-- List -->
+    <string name="empty_notes">Saugykloje „%1$s“ dar nėra užrašų.\nSpauskite +, kad sukurtumėte.</string>
+    <string name="add_note">Pridėti užrašą</string>
+
+    <string name="load_failed">Nepavyko įkelti užrašų: %1$s</string>
+
+    <!-- Sync -->
+    <string name="sync">Sinchronizuoti</string>
+    <string name="sync_done">Sinchronizuota: %1$d → SQLite, %2$d → failas. Iš viso užrašų: %3$d</string>
+    <string name="sync_failed">Sinchronizuoti nepavyko: %1$s</string>
+
+    <!-- View -->
+    <string name="view_note">Užrašas</string>
+    <string name="note_meta">%1$s · %2$s</string>
+    <string name="note_not_found">Užrašas nerastas</string>
+    <string name="edit">Redaguoti</string>
+    <string name="delete">Ištrinti</string>
+    <string name="delete_title">Ištrinti užrašą?</string>
+    <string name="delete_message">Šis užrašas bus ištrintas.</string>
+    <string name="cancel">Atšaukti</string>
+    <string name="note_deleted">Užrašas ištrintas</string>
+
+    <!-- Edit -->
+    <string name="new_note">Naujas užrašas</string>
+    <string name="edit_note">Redaguoti užrašą</string>
+    <string name="saving_to">Saugoma į: %1$s</string>
+    <string name="hint_title">Pavadinimas</string>
+    <string name="hint_content">Turinys</string>
+    <string name="save">Išsaugoti</string>
+    <string name="note_saved">Užrašas išsaugotas</string>
+    <string name="error_title_empty">Pavadinimas negali būti tuščias</string>
+    <string name="error_content_empty">Turinys negali būti tuščias</string>
+</resources>

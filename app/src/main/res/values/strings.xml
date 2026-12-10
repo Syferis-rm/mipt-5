@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Notes</string>
+
+    <!-- Storage -->
+    <string name="storage_label">Storage</string>
+    <string name="storage_sqlite">SQLite</string>
+    <string name="storage_file">JSON file</string>
+
+    <!-- List -->
+    <string name="empty_notes">No notes in %1$s yet.\nTap + to create one.</string>
+    <string name="add_note">Add note</string>
+
+    <string name="load_failed">Could not load notes: %1$s</string>
+
+    <!-- Sync -->
+    <string name="sync">Sync</string>
+    <string name="sync_done">Synchronized: %1$d → SQLite, %2$d → file. Notes total: %3$d</string>
+    <string name="sync_failed">Synchronization failed: %1$s</string>
+
+    <!-- View -->
+    <string name="view_note">Note</string>
+    <string name="note_meta">%1$s · %2$s</string>
+    <string name="note_not_found">Note not found</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete note?</string>
+    <string name="delete_message">This note will be deleted.</string>
+    <string name="cancel">Cancel</string>
+    <string name="note_deleted">Note deleted</string>
+
+    <!-- Edit -->
+    <string name="new_note">New note</string>
+    <string name="edit_note">Edit note</string>
+    <string name="saving_to">Saving to: %1$s</string>
+    <string name="hint_title">Title</string>
+    <string name="hint_content">Content</string>
+    <string name="save">Save</string>
+    <string name="note_saved">Note saved</string>
+    <string name="error_title_empty">Title cannot be empty</string>
+    <string name="error_content_empty">Content cannot be empty</string>
+</resources>
